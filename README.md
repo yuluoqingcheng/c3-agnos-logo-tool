@@ -8,7 +8,7 @@
 [![Vue 3](https://img.shields.io/badge/Vue.js-3.4-4FC08D?style=for-the-badge&logo=vuedotjs)](https://vuejs.org/)
 [![Vite](https://img.shields.io/badge/Vite-5.3-646CFF?style=for-the-badge&logo=vite)](https://vitejs.dev/)
 [![Element Plus](https://img.shields.io/badge/Element%20Plus-2.7-409EFF?style=for-the-badge&logo=element)](https://element-plus.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.style=for-the-badge)](#-开源协议)
+[![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](#-开源协议)
 
 </div>
 
@@ -58,17 +58,17 @@
 
 ```mermaid
 graph TD
-    Renderer[Vue 3 + Element Plus + Tailwind CSS 界面] <--> |IPC API| Main[Electron 31 Main Process]
-    Main --> ImageEngine[Node.js 图像处理引擎 (Sharp + Pure Buffer)]
-    Main --> SSHEngine[Node.js SSH 引擎 (ssh2 + PPK Parser)]
-    Main --> PackEngine[恢复包打包引擎 (archiver)]
+    Renderer["Vue 3 + Element Plus + Tailwind CSS 界面"] --> |IPC API| Main["Electron 31 Main Process"]
+    Main --> ImageEngine["Node.js 图像处理引擎 (Sharp + Pure Buffer)"]
+    Main --> SSHEngine["Node.js SSH 引擎 (ssh2 + PPK Parser)"]
+    Main --> PackEngine["恢复包打包引擎 (archiver)"]
     
-    ImageEngine --> SplashImg[splash_custom.img (34226176 B)]
-    ImageEngine --> BgJpg[bg.jpg (1080x2160)]
+    ImageEngine --> SplashImg["splash_custom.img (34226176 B)"]
+    ImageEngine --> BgJpg["bg.jpg (1080x2160)"]
     
-    SSHEngine --> C3Device[openpilot comma 3 / 3X (AGNOS)]
-    C3Device --> BackupDir[/data/agnos_logo_tool/backup/]
-    C3Device --> FlashScript[sudo sh /data/agnos_logo_tool/install_logo.sh]
+    SSHEngine --> C3Device["openpilot comma 3 / 3X (AGNOS)"]
+    C3Device --> BackupDir["/data/agnos_logo_tool/backup/"]
+    C3Device --> FlashScript["sudo sh /data/agnos_logo_tool/install_logo.sh"]
 ```
 
 ---
